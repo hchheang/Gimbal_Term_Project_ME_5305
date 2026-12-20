@@ -9,6 +9,10 @@ Welcome to my ME 5305 project portfolio. In the Fall 2026 term, I designed an iP
 
 
 ## Demonstration
+
+Two-axis joystick demonstration: Watch how joystick input commands the two motor axes. The firmware reads and normalizes the joystick ADC values, then generates open-loop motor commands during a timed test. Encoder feedback and stabilization were not part of this demonstration.
+
+
 [Watch the gimbal demonstration](https://youtube.com/shorts/pFN1IA4APmU)
 
 

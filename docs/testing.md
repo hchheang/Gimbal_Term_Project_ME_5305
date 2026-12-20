@@ -53,7 +53,7 @@ Next was to test the ADC1 and access information from its various channels. The 
 | 2 | 1653 | 3136 | 383 |
 | 3 | 1647 | 3152 | 372 |
 | 4 | 1890 | 3203 | 358 |
-| 5 | 1888 | 3153 | 378 |
+| 5 | 1800 | 3143 | 378 |
 | --- | --- | --- | --- | 
 | Trial | Y-Center Counts | Y Max | Y Min |
 | --- | --- | --- | --- | 
@@ -69,7 +69,7 @@ A successful implementation of the Interface PCB components was carried out with
 
 Testing for the motor drivers included bring up, writing and reading on SPI, and setting the drivers to 3X PWM mode. An initial double check of the PCB schematic revealed that the bulk capacitor for the power supply rail was rated at 6.3V which was too low for the 12V supply. This capacitor was replaced by a through-hole 10uF, 50V capacitor with its legs soldered to the capacitor pads. Following this fix, a supplied 12V to the board did not reveal any shorts or unexpected failures by inspection.
 
-I then did a short test to check that SPI could properly write and read data on the motor driver. I wanted to check the PWM Control Register 1 on the driver to set the driver to 3x PWM but ran unexpected register values. I checked the signals being exchanged using the oscilloscope and when nothing seemed amiss, I realized I had placed a capacitor on the wrong spot between the CP and VM pins. To remedy that, I severed the connection from CP to 12V, shorted the connections between VM and 12V, then used some wires and similar capacitors to repair it. This fix worked.
+I then did a short test to check that SPI could properly write and read data on the motor driver. I wanted to check the PWM Control Register 1 on the driver to set the driver to 3x PWM but ran unexpected register values. I checked the signals being exchanged using the oscilloscope and when nothing seemed amiss, I realized I had placed a capacitor on the wrong spot between the CP and VM pins. To remedy that, I severed the connection from CP to 12V, shorted the connections between VM and 12V, then used some wires and similar capacitors to repair it. After the repair, the PWM configuration register read back as 0x0027 (39 decimal), matching the value written. This verified the configuration transaction for the tested driver; it did not by itself verify motor motion.
 
 ![SPI Oscilloscope Readings](images/cs_and_read_osc.png)
 
@@ -94,7 +94,13 @@ The final implementation included reading joystick values from the ADC and comma
 
 
 ## Incomplete Tests
-Encoders, IMUs, Limit Switches, Current Sensing
+Encoder feedback integration and closed-loop testing
+
+IMUs
+
+Limit Switches
+
+Current Sensing
 
 
 

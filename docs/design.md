@@ -13,14 +13,18 @@ title: Design
 ## Design Goal
 
 The goal of this project was to develop a motorized gimbal that could
-control the orientation of a mounted payload. Our design combined a
-mechanical gimbal, brushless motors, sensors, a user interface, and
-custom electronics controlled by an STM32 microcontroller.
+control the orientation of a mounted payload. The project aimed to 
+provide a stable, controllable platform for an iPhone camera as the 
+supporting structure moved.Our design combined a mechanical gimbal, 
+brushless motors, sensors, a user interface, and custom electronics 
+controlled by an STM32 microcontroller.
 
 The intended system would use sensor feedback to control orientation.
 For the final demonstration, we focused on integrating the joystick,
 microcontroller, motor drivers, and two motors using open-loop control.
-
+In the final test, joystick inputs were converted into motor commands 
+that moved two axes of the mechanical assembly. Sensor-based 
+stabilization was not demonstrated.
 
 ![Gimbal Render](images/gimbal_render.png)
 
@@ -133,8 +137,7 @@ The electronics were divided among three custom boards:
   connections to the other system components.
 - **Motor-driver board:** contains the three-phase motor drivers and
   connections to the motors.
-- **Interface board:** contains [confirm the buttons, LEDs, and other
-  components present on the board].
+- **Interface board:** contains buttons and LEDs
 
 Dividing the electronics among boards helped the team package the
 components within the mechanical assembly and organize the motor-driver
@@ -181,8 +184,8 @@ For a 5 V input and 3.3 V output, the voltage drop is 1.7 V. The
 estimated power dissipation therefore depends on the current drawn from
 the 3.3 V rail. For conservative calculations I assumed the highest possible
 current draw from this rail (150mA) which gives a maximum of 0.255W power
-dissipated. With a thermal resistance of 37.5 C/W, that gives a maximum
-junction temperature of 34.56 C.
+dissipated. With a junction-to-board characterization parameter of 37.5 C/W,
+that gives a maximum junction temperature of 34.56 C.
 
 Boost-converter losses depend on the load and conversion efficiency.
 Those losses are distributed among the converter and surrounding

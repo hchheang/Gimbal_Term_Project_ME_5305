@@ -2,7 +2,7 @@
 
 layout: default
 
-title: Design
+title: Firmware
 
 ---
 
@@ -18,6 +18,8 @@ joystick and motor drivers. The intended full control block diagram is
 shown below.
 
 ![Firmware block diagram](images/block_diagram.png)
+
+*Intended control architecture*
 
 
 For the final demonstration, the firmware:
@@ -70,6 +72,7 @@ diagram architecture is shown below for this 10 second test.
 
 ![Actual block diagram](images/actual_diagram.png)
 
+*Demonstrated program flow*
 
 ## Joystick Input
 
@@ -94,7 +97,8 @@ field speed and direction. A positive or negative command reverses the
 direction of the field, while a command near zero stops the field from
 advancing.
 
-```float xCommand = xAxis.pos();
+```cpp
+float xCommand = xAxis.pos();
 float yCommand = yAxis.pos();
 
 motor2.updateOpenLoop(xCommand, dt);
@@ -179,10 +183,9 @@ project:
 - **Encoder:** An AS5600 angle reading was tested over I²C. Encoder
   feedback was not integrated into the demonstrated motor-control loop.
 - **Battery monitoring:** Battery-reading code was developed and tested
-  separately. [Confirm its final status in the uploaded project.]
+  separately.
 - **Buttons and LEDs:** Button and indicator functionality were
-  developed or tested separately. [Confirm which code is present and
-  what was tested.]
+  developed or tested separately.
 
 These components provide a starting point for future integration, but
 their presence in the repository does not imply they were part of the
