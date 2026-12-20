@@ -1,0 +1,4 @@
+../Core/Src/batt_reader.cpp:10:1:Batt_Reader::Batt_Reader()	1
+../Core/Src/batt_reader.cpp:14:1:Batt_Reader::Batt_Reader(ADC_HandleTypeDef*, uint32_t)	1
+../Core/Src/batt_reader.cpp:21:6:bool Batt_Reader::ADC_status()	1
+../Core/Src/batt_reader.cpp:25:10:uint32_t Batt_Reader::getCounts()	1

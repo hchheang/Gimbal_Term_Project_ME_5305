@@ -1,0 +1,1 @@
+../Core/Src/adc_reader.cpp:9:6:bool readAdcChannel(ADC_HandleTypeDef*, uint32_t, uint32_t&)	4

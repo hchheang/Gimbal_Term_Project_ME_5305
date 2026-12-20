@@ -1,0 +1,9 @@
+../Core/Src/motor.cpp:11:1:Motor::Motor(TIM_HandleTypeDef*, SPI_HandleTypeDef*, GPIO_TypeDef*, uint16_t, GPIO_TypeDef*, uint16_t)	24	static
+../Core/Src/motor.cpp:29:6:bool Motor::transfer(uint8_t*, uint8_t*)	40	static
+../Core/Src/motor.cpp:38:6:bool Motor::faultActive()	16	static
+../Core/Src/motor.cpp:43:6:bool Motor::begin()	40	static
+../Core/Src/motor.cpp:89:6:bool Motor::preparePWM()	24	static
+../Core/Src/motor.cpp:117:6:bool Motor::setDuty(float, float, float)	40	static
+../Core/Src/motor.cpp:142:6:bool Motor::updateOpenLoop(float, float)	56	static
+../Core/Src/motor.cpp:171:6:void Motor::on()	16	static
+../Core/Src/motor.cpp:177:6:void Motor::off()	16	static

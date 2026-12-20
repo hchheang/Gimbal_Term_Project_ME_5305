@@ -1,0 +1,4 @@
+../Core/Src/joystick_axis.cpp:10:1:Joystick_Axis::Joystick_Axis()	1
+../Core/Src/joystick_axis.cpp:14:1:Joystick_Axis::Joystick_Axis(ADC_HandleTypeDef*, uint32_t)	1
+../Core/Src/joystick_axis.cpp:19:6:bool Joystick_Axis::getCounts()	1
+../Core/Src/joystick_axis.cpp:23:7:float Joystick_Axis::pos()	5

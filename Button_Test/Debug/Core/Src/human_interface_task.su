@@ -1,0 +1,2 @@
+../Core/Src/human_interface_task.cpp:9:1:HMI_Task::HMI_Task(Button&, Joystick_Axis&, Joystick_Axis&, uint32_t, bool&, bool&)	24	static
+../Core/Src/human_interface_task.cpp:30:6:void HMI_Task::run()	40	static

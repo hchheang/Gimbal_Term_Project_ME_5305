@@ -1,0 +1,2 @@
+../Core/Src/indicator_task.cpp:10:1:Indicator_Task::Indicator_Task(LED&, LED&, bool&, bool&, bool&)	24	static
+../Core/Src/indicator_task.cpp:26:6:void Indicator_Task::run()	24	static
