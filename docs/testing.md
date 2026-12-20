@@ -72,19 +72,20 @@ Testing for the motor drivers included bring up, writing and reading on SPI, and
 I then did a short test to check that SPI could properly write and read data on the motor driver. I wanted to check the PWM Control Register 1 on the driver to set the driver to 3x PWM but ran unexpected register values. I checked the signals being exchanged using the oscilloscope and when nothing seemed amiss, I realized I had placed a capacitor on the wrong spot between the CP and VM pins. To remedy that, I severed the connection from CP to 12V, shorted the connections between VM and 12V, then used some wires and similar capacitors to repair it. This fix worked.
 
 ![SPI Oscilloscope Readings](images/cs_and_read_osc.png)
-<p><em>*Green: chip select signal, yellow: MOSI (MCU to Driver), blue: SPI Clock*<p><em>
+
+*Green: chip select signal, yellow: MOSI (MCU to driver), blue: SPI clock.*
 
 ![CP and VM Cap Issue](images/cp_vm_issue_cap.png)
 
-<p><em>*Identified issue with the capacitor placement.*</em></p>
+*Identified issue with the capacitor placement.*
 
 ![Cutting the trace](images/trace_surgery.png)
 
-<p><em>*Cutting the trace to disconnect CP and 12V*<p><em>
+*Cutting the trace to disconnect CP and 12V.*
 
-![Final fix implementation](images/cap_soln.png)
+![Final fix implementation](images/final_cap_soln.png)
 
-<p><em>*Final implementation of both capacitor fixes*<p><em>
+*Final implementation of both capacitor fixes.*
 
 After the fixes, I could see expected register values and write to them to set the driver to 3x PWM mode. I could successfully turn a motor using these drivers!
 
