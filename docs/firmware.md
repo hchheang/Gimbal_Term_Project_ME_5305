@@ -17,7 +17,7 @@ It was organized into classes for individual components, including the
 joystick and motor drivers. The intended full control block diagram is 
 shown below.
 
-!(Firmware block diagram)[images/block_diagram.png]
+![Firmware block diagram](images/block_diagram.png)
 
 
 For the final demonstration, the firmware:
@@ -32,24 +32,6 @@ For the final demonstration, the firmware:
 6. Called `motor3.off()` to put the shared drivers to sleep.
 The demonstration used open-loop control: encoder measurements were not
 used to correct the motor commands.
-
-## Firmware Architecture
-
-The main components used in the demonstrated test were:
-
-| Component | Responsibility |
-|---|---|
-| `Joystick_Axis` | Read an ADC channel and convert its count to a calibrated position command |
-| `Motor` | Configure a motor driver and update its three PWM outputs |
-| Main test loop | Read the joystick, update both motors, and monitor for errors |
-
-The project also contains code for other components developed during
-the project, including [list the additional drivers that are present in
-the uploaded firmware]. Their inclusion in the repository does not mean
-they were all integrated into the final demonstration.
-
-[Add a program-flow diagram showing initialization, joystick reading,
-motor updates, fault checks, and the timed shutdown.]
 
 ## Drivers and Tasks
 
@@ -71,6 +53,23 @@ The motor demonstration used the ADC reader, joystick-axis class, and
 motor class together. The remaining files were developed for other
 subsystems or the intended architecture; their presence does not mean
 they were integrated into the final demonstration.
+
+## Firmware Architecture
+
+The main components used in the demonstrated test were:
+
+| Component | Responsibility |
+|---|---|
+| `Joystick_Axis` | Read an ADC channel and convert its count to a calibrated position command |
+| `Motor` | Configure a motor driver and update its three PWM outputs |
+| Main test loop | Read the joystick, update both motors, and monitor for errors |
+
+The project still included the drivers outlined in the previous section
+but it only used the joystick and motor drivers. The actual block
+diagram architecture is shown below for this 10 second test.
+
+![Actual block diagram](images/actual_diagram.png)
+
 
 ## Joystick Input
 
