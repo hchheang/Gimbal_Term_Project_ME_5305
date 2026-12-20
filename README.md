@@ -119,7 +119,6 @@ Tested board revision: December 15, 2026 Revision
 \### Hardware Rework
 
 
-
 The motor-driver board was reworked to correct the 12 V, VM, and
 
 charge-pump connections. Underrated motor-driver supply capacitors were
