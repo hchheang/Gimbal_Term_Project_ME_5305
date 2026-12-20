@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>{{ page.title }} | Gimbal Project</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #252a34;
+      background: #ffffff;
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 220px;
+      padding: 24px;
+      box-sizing: border-box;
+      background: #f4f5f8;
+      overflow-y: auto;
+    }
+
+    .sidebar h2 {
+      font-size: 20px;
+      margin-top: 0;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 9px 0;
+      color: #344a77;
+      text-decoration: none;
+    }
+
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      margin-left: 220px;
+      max-width: 850px;
+      padding: 35px 45px;
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 700px) {
+      .sidebar {
+        position: static;
+        width: auto;
+      }
+
+      main {
+        margin-left: 0;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="sidebar">
+    <h2>Gimbal Project</h2>
+
+    <a href="{{ '/' | relative_url }}">Overview</a>
+    <a href="{{ '/design.html' | relative_url }}">Design</a>
+    <a href="{{ '/firmware.html' | relative_url }}">Firmware</a>
+    <a href="{{ '/testing.html' | relative_url }}">Testing</a>
+    <a href="{{ '/reference.html' | relative_url }}">BOM &amp; Pinouts</a>
+  </nav>
+
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
