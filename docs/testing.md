@@ -39,6 +39,7 @@ Testing confirmed that power was being properly supplied to the board.
 The next test included confirming that the in-class ST-Link could actually flash code to the microcontroller. A simple test was performed by building code and debugging in the IDE to see if the ST-Link to MCU connection was acknowledged. Once this test was successful, I moved on to testing some simple code for GPIO pins. 
 
 ![stlink with the mcu](images/st_link_with_mcu.png)
+
 *ST-Link connection to the microcontroller board*
 
 An early test with one of our components was button response read by a GPIO. This test involved experimenting with various debounce times to see how short this period could be for the button press to properly update an ON_FLG variable. The shortest time I tested was a 10ms debounce interval for the first rising edge to stabilize at HIGH and from the first LOW reading to a stable LOW reading. This test was conducted for various GPIO pins around the pinouts to verify their functionality on the MCU. 
@@ -74,12 +75,15 @@ I then did a short test to check that SPI could properly write and read data on 
 *Green: chip select signal, yellow: MOSI (MCU to Driver), blue: SPI Clock*
 
 ![CP and VM Cap Issue](images/cp_vm_issue_cap.png)
+
 *Identified issue with the capacitor placement*
 
 ![Cutting the trace](images/trace_surgery.png)
+
 *Cutting the trace to disconnect CP and 12V*
 
-![Final fix implementation](cap_soln.png)
+![Final fix implementation](images/cap_soln.png)
+
 *Final implementation of both capacitor fixes*
 
 After the fixes, I could see expected register values and write to them to set the driver to 3x PWM mode. I could successfully turn a motor using these drivers!
