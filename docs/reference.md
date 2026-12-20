@@ -128,26 +128,27 @@ title: BOM & Pinouts
 # BOM
 <table>
   <thead>
-    <tr><th>Category</th><th>Item</th><th>Cost</th></tr>
+    <tr><th>Category</th><th>Item</th><th>PN</th><th>Cost</th></tr>
   </thead>
   <tbody>
-    <tr><td>Interface Board</td><td>Buttons</td><td rowspan="9">$584.03</td></tr>
-    <tr><td></td><td>LEDs</td></tr>
-    <tr><td>Motor Driver Board</td><td>Motor Drivers</td></tr>
-    <tr><td rowspan="6">Microcontroller Board</td><td>STM32F411VCT6</td></tr>
-    <tr><td>LDO Regulator</td></tr>
-    <tr><td>LSE Crystal</td></tr>
-    <tr><td>HSE Crystal</td></tr>
-    <tr><td>Boost Regulator</td></tr>
-    <tr><td>Headers</td></tr>
-    <tr><td rowspan="5">Off-the-Shelf</td><td>Motors/Encoders</td><td>$116.61</td></tr>
-    <tr><td>IMU</td><td>$40.72</td></tr>
-    <tr><td>Battery/Battery Holder</td><td>$12.99</td></tr>
-    <tr><td>Joystick</td><td>$7.00</td></tr>
-    <tr><td>General Hardware</td><td>$156.02</td></tr>
-    <tr><td colspan="2">Total</td><td>$917.37</td></tr>
+    <tr><td>Interface Board</td><td>Buttons</td><td>TS15-1212-70-BK-160-SCR-D</td><td rowspan="9">$584.03</td></tr>
+    <tr><td></td><td>LEDs</td><td>LTST-C171GKT</td></tr>
+    <tr><td>Motor Driver Board</td><td>Motor Drivers</td><td>DRV8376SNLGR</td></tr>
+    <tr><td rowspan="6">Microcontroller Board</td><td>Microcontroller</td><td>STM32F411VCT6</td></tr>
+    <tr><td>LDO Regulator</td><td>TPS7B6933DBVR</td></tr>
+    <tr><td>LSE Crystal</td><td>ABS07-32.768KHZ-7-T</td></tr>
+    <tr><td>HSE Crystal</td><td>ABM8W-25.0000MHZ-8-D1X-T3</td></tr>
+    <tr><td>Boost Regulator</td><td>TPS61288RQQR</td></tr>
+    <tr><td>Headers</td><td>-</td></tr>
+    <tr><td rowspan="5">Off-the-Shelf</td><td>Motors/Encoders</td><td>4015 BLDC, AS5600</td><td>$116.61</td></tr>
+    <tr><td>IMU</td><td>LSM6DS3TR</td><td>$40.72</td></tr>
+    <tr><td>Battery/Battery Holder</td><td>7.68275E+11</td><td>$12.99</td></tr>
+    <tr><td>Joystick</td><td>PSP 2-Axis</td><td>$7.00</td></tr>
+    <tr><td>General Hardware</td><td>-</td><td>$156.02</td></tr>
+    <tr><td colspan="2">Total</td><td></td><td>$917.37</td></tr>
   </tbody>
 </table>
+
 
 
 
